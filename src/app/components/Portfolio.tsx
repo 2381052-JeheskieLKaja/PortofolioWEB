@@ -5,6 +5,8 @@ import ExtraPocketImage from "../images/Extra-Pocket-Mobile-App.webp";
 import CloningWebsiteImage from "../images/Cloning-Website.webp";
 import GoogleDriveImage from "../images/googledrive.webp";
 import SocialMediaImage from "../images/medsos.webp";
+import VmixImage from "../images/vmix.jpeg";
+import ComingSoonImage from "../images/comingsoon.png";
 
 const projects = [
   {
@@ -42,14 +44,14 @@ const projects = [
     description:
       "Delivered high-quality livestream broadcasts through precise camera handling, audio management, and live production control.",
     image:
-      "https://images.unsplash.com/photo-1666723043169-22e29545675c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjB3b3Jrc3BhY2UlMjBkZXNrfGVufDF8fHx8MTc3MDE3NjM0Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      VmixImage,
     tags: ["Vmix", "OBS Studio", "Atem Switcher"],
   },
   {
     title: "Coming Soon",
     description: "Will be announced",
     image:
-      "https://images.unsplash.com/photo-1666723043169-22e29545675c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjB3b3Jrc3BhY2UlMjBkZXNrfGVufDF8fHx8MTc3MDE3NjM0Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      ComingSoonImage,
     tags: ["Soon", "Soon", "Soon"],
   },
 ];

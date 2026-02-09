@@ -7,12 +7,13 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center justify-center relative overflow-hidden"
+      className="min-h-screen flex items-center justify-center relative overflow-hidden "
     >
       {/* Unblurred mountain background */}
+
       <div
         style={{ backgroundImage: `url(${test})` }}
-        className="absolute inset-0 bg-cover bg-center]"
+        className="absolute inset-0 bg-cover bg-center blur-sm"
       ></div>
       <div className="absolute inset-0 bg-gradient-to-br from-slate-900/50 via-gray-800/40 to-slate-900/60"></div>
 
@@ -63,7 +64,7 @@ export function Hero() {
               letterSpacing: "-0.02em",
             }}
           >
-            INFO LOKER DONG. #izin #prinsip
+            {"<This is my Archive/>"}
             <span className="bg-gradient-to-r from-slate-200 to-white bg-clip-text text-transparent"></span>
           </motion.h1>
 
